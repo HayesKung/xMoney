@@ -72,5 +72,6 @@ xMoney 全渠道赚钱闭环五环：产品 → 网盘承载 → 渠道销售 �
 - [选品与运营方法论](methodology-selection-and-ops.md)
 - [管家架构](xianyu-butler-architecture.md)
 - [browser_mode 改造](xianyu-butler-browser-mode.md)
+- [闲鱼管家 × Muse 专职客服方案](xianyu-muse-customer-service.md)
 - [客服规则](xianyu-cs-rules.md)
 - [网盘自动发货 SOP](netdisk-autodeliver-sop.md)

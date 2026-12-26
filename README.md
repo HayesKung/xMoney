@@ -29,6 +29,7 @@
 
 ## 文档
 - [闲鱼管家完整闭环：背景、现状与当前问题](docs/xianyu-butler-closed-loop.md)
+- [闲鱼管家 × Muse 专职客服方案](docs/xianyu-muse-customer-service.md)
 - [网盘自动发货 SOP](docs/netdisk-autodeliver-sop.md)
 - [闲鱼管家 Windows 本机部署](docs/xianyu-butler-windows-handoff.md)
 - [管家改 ChatGPT API](docs/xianyu-butler-openai-mod.md)
