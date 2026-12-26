@@ -2,6 +2,17 @@
 
 更新：2026-12-26。本文只记录方法与状态，不含账号、买家、订单号、链接、提取码与任何凭据。
 
+## 当前执行入口
+
+**闲鱼新消息如何通知客服，以[最简邮件通知闭环方案](xianyu-muse-email-closed-loop.md)为准。** 下文保留 2026-12-26 的业务背景、试运行记录与验收纪律。原方案中的固定人选、Muse 定时查网页及旧任务书的接入步骤，如与本方案冲突，按本方案执行。
+
+| 使用人 | 完整指令 | 本轮边界 |
+|---|---|---|
+| 管家开发者 | [Kimi 执行提示词](xianyu-muse-email-kimi-prompt.md) | 复用 watcher、SMTP 和 V2Ray，只补邮件通知，不重做原有 25 项改造 |
+| 卖家指定的任一位客服 | [Muse 执行提示词](xianyu-muse-mail-watch-prompt.md) | 守望 Muse Mail，有有效业务通知才按需进入闲鱼，成员之间沿用 Muse 原生通信 |
+
+管家定时监听继续运行。日常新消息邮件发给指定 Muse，卖家本人仍只接收需要决策或处理异常的升级。先用随机编号盲测收件，再用自然咨询验证浏览器审批和客服处理。此前的 G1–G5、M1 结论不变。
+
 ## 整体背景
 
 xMoney 全渠道赚钱闭环五环：产品 → 网盘承载 → 渠道销售 → 管家与客服自动发货 → 推广与复盘回流。闲鱼是第一前线：数字产品与定制服务上架销售，付款后自动发货网盘链接，客服咨询尽量自动闭环，人工只处理报价、退款与争议。
@@ -72,6 +83,7 @@ xMoney 全渠道赚钱闭环五环：产品 → 网盘承载 → 渠道销售 �
 - [选品与运营方法论](methodology-selection-and-ops.md)
 - [管家架构](xianyu-butler-architecture.md)
 - [browser_mode 改造](xianyu-butler-browser-mode.md)
-- [闲鱼管家 × Muse 专职客服方案](xianyu-muse-customer-service.md)
+- [闲鱼管家 × Muse 专职客服方案（历史参考）](xianyu-muse-customer-service.md)
+- [原 25 项实施任务书（历史参考）](xianyu-muse-implementation-tasks.md)
 - [客服规则](xianyu-cs-rules.md)
 - [网盘自动发货 SOP](netdisk-autodeliver-sop.md)

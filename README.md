@@ -2,6 +2,15 @@
 
 内容产品化 → 网盘承载 → 多渠道分发销售 → 自动发货 + AI 客服 → 推广佣金叠加 → 数据复盘再投内容。
 
+## 闲鱼客服接入
+
+**本轮以[最简邮件通知闭环方案](docs/xianyu-muse-email-closed-loop.md)为准。** 闲鱼管家沿用 watcher 发现新消息，经本机 V2Ray 连接已有 SMTP 发件服务器。卖家指定一位 Muse 守望自己的邮箱，有业务才访问已登录的闲鱼页面。取消 Muse 定时巡检网页，保留管家监听和已有业务能力。
+
+- [给 Kimi 的完整执行提示词](docs/xianyu-muse-email-kimi-prompt.md) · 只补管家邮件通知，做隔离验证。
+- [给指定 Muse 的完整执行提示词](docs/xianyu-muse-mail-watch-prompt.md) · 设置 Muse Mail 守望，收到有效通知后按授权处理。
+
+旧版专职客服方案和 25 项任务书仅供追溯，本轮不重复执行。邮件实收、Muse 主动发现和浏览器操作仍需分别验证。
+
 ## 闭环五环
 1. **产品环**：数字内容产品（资料包/模板/教程），备稿打包，文件名带版本号。
 2. **承载环**：百度网盘「闲鱼产品」文件夹为主、夸克备份；每产品专属分享链接+提取码。
@@ -29,7 +38,7 @@
 
 ## 文档
 - [闲鱼管家完整闭环：背景、现状与当前问题](docs/xianyu-butler-closed-loop.md)
-- [闲鱼管家 × Muse 专职客服方案](docs/xianyu-muse-customer-service.md)
+- [闲鱼管家 × Muse 专职客服方案（历史参考）](docs/xianyu-muse-customer-service.md)
 - [网盘自动发货 SOP](docs/netdisk-autodeliver-sop.md)
 - [闲鱼管家 Windows 本机部署](docs/xianyu-butler-windows-handoff.md)
 - [管家改 ChatGPT API](docs/xianyu-butler-openai-mod.md)
